@@ -1,4 +1,4 @@
-To **more easily control the i2c device using GPIO**
+To **more easily access flash memory**
 <br>
 
 #### Public Functions
