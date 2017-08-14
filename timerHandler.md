@@ -34,8 +34,8 @@ typedef enum{
 ```c
 typedef struct
 {
-        DUALTIMER_TypeDef* Register;
-        DUALTIMER_InitTypDef Definition;
-        IRQn_Type IRQNum;
+    DUALTIMER_TypeDef* Register;
+    DUALTIMER_InitTypDef Definition;
+    IRQn_Type IRQNum;
 }HW_TimerStructure;
 ```
