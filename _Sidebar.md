@@ -2,7 +2,7 @@
  - [Overview](https://github.com/Wiznet-OpenHardware/W7500x_Platform_Firmware/wiki/Home)
 
 ###### API
- - [[Intermediate Layer]]
+ - [[core]]
    - [[adcHandler]]
    - [[crgHandler]]
    - [[dmaHandler]]
