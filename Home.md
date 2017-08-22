@@ -10,7 +10,7 @@ The starting point of the arrow is the calling side. (In other words, the one wi
 
 That is, the calling side is dependent on the called side.
 
-![Firmware Structure](https://user-images.githubusercontent.com/18085958/29264099-b5678c62-8116-11e7-82a7-98417995a0ca.png)
+![Firmware Structure](https://user-images.githubusercontent.com/18085958/29550780-8e08c5d4-874a-11e7-8478-4b109e6ecb26.png)
 
 Refer to the above image and follow the rules below when writing the firmware
 - **Do not call upper layer code from lower layer.**
