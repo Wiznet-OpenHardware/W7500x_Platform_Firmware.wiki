@@ -1,5 +1,5 @@
 ### Purpose
-W7500x_Platform_Firmware provides ease of development for users and developers and maximizes maintenance efficiency through removal of dependency of old firmware and application of coding style.
+W7500x_Platform_Firmware provides **ease of development for users and developers** and **maximizes maintenance efficiency** through removal of dependency of old firmware and application of coding style.
 
 <br>
 
@@ -14,8 +14,10 @@ That is, the calling side is dependent on the called side.
 
 Refer to the above image and follow the rules below when writing the firmware
 - **Do not call upper layer code from lower layer.**
+
   In other words, you should not call the contents of the application from the library.
-  However, due to the characteristic of the embedded firmware, Some allow.
+  However, due to the characteristic of the embedded firmware, Some allow.
 
 - **Follow the coding style.**
+
   The coding style follows [WIZnet C Coding Style Guide](https://forum.wiznet.io/t/Rule-WIZnet-C-Coding-Style-Guide/3259), and strictly follows the rules especially for the naming part.
