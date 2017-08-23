@@ -33,11 +33,3 @@ void delayUsForSoftI2C(uint16_t microsecond);
 ```
 
 #### Private Structures
-```c
-typedef struct{
-        GPIO_TypeDef* scl_port;
-        uint16_t scl_pin;
-        GPIO_TypeDef* sda_port;
-        uint16_t sda_pin;
-}HW_GpioI2CStructure;
-```
